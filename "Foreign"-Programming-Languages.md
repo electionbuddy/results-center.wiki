@@ -1,5 +1,3 @@
-# Alternative Languages & Frameworks
-
 > **Audience:** Candidates who are stronger in Go, Python, JavaScript/Node, Elixir, Kotlin, C#, etc., and have limited Ruby experience.
 >
 > **TL;DR:** You *may* implement the challenge in a language other than Ruby **if** you compensate by making your solution easy for us to build, run, and understand. Clear communication becomes part of the assessment.
