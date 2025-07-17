@@ -23,24 +23,24 @@ Output: (W, C, P)
         C — map answer_id → integer vote count
         P — map answer_id → float proportion (0 ≤ p ≤ 1)
 
-1  C ← empty map
-2  for each ballot b in B do
-3      a ← b[q]                          ▷ lookup chosen answer for q
-4      if a ≠ null then                  ▷ ignore blank ballots
-5          C[a] ← C.get(a, 0) + 1
-6
-7  N ← Σ_{a∈C} C[a]                      ▷ total valid votes
-8  if N = 0 then                         ▷ no ballots case
-9      return (∅, {}, {})
-10
-11 P ← empty map
-12 for each a in C do
-13     P[a] ← C[a] / N                   ▷ fraction in [0,1]
-14
-15 maxVotes ← max_{a∈C} C[a]
-16 W ← { a | C[a] = maxVotes }           ▷ possibly >1 (tie)
-17
-18 return (W, C, P)
+  C ← empty map
+  for each ballot b in B do
+      a ← b[q]                          ▷ lookup chosen answer for q
+      if a ≠ null then                  ▷ ignore blank ballots
+          C[a] ← C.get(a, 0) + 1
+
+  N ← Σ_{a∈C} C[a]                      ▷ total valid votes
+  if N = 0 then                         ▷ no ballots case
+      return (∅, {}, {})
+
+ P ← empty map
+ for each a in C do
+     P[a] ← C[a] / N                   ▷ fraction in [0,1]
+
+ maxVotes ← max_{a∈C} C[a]
+ W ← { a | C[a] = maxVotes }           ▷ possibly >1 (tie)
+
+ return (W, C, P)
 ```
 
 **Time Complexity:** O(|B|) — linear in the number of ballots.
