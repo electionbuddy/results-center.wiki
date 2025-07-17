@@ -1,3 +1,6 @@
+# Quick Menu
+
+
 * [Nexus](https://github.com/electionbuddy/results-center/wiki)
 * ["Foreign" Programming Languages](https://github.com/electionbuddy/results-center/wiki/%22Foreign%22-Programming-Languages)
 * **Coding Challenge References**
